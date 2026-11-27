@@ -31,7 +31,7 @@ DESCRIPTION:Une heure\, une décennie : la musique change d'époque toutes les h
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Chronosoirée JBTV x Nolarsen
-TRIGGER:-PT3H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
