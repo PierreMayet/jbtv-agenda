@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JBTV ECE//Chronosoiree//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chronosoiree-20261209@jbtv-ece
+DTSTAMP:20261127T132000Z
+DTSTART:20261209T190000Z
+DTEND:20261210T010000Z
+SUMMARY:Chronosoirée JBTV x Nolarsen
+LOCATION:California Avenue\, 33 bis rue des Lombards\, 75001 Paris
+DESCRIPTION:Une heure\, une décennie : la musique change d'époque toutes les heures + stands photo.\nDresscode : années 2000.\n\nPrix des consos au bar (indicatifs) :\n- 4 € : pinte\, verre de vin\, soft\, cocktail du jour\n- 2 € : shot vodka ou rhum au sirop\n\nBillet nominatif\, pièce d'identité obligatoire (18+).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chronosoirée JBTV x Nolarsen
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
